@@ -1,0 +1,188 @@
+{
+ "projects": [
+  {
+   "id": "duilleoga",
+   "name": "Duilleoga",
+   "img": "img/duilleoga.webp",
+   "w": 1100,
+   "h": 733,
+   "text": {
+    "en": "Simone, Beatrice, and Simone, despite their young age, are already accomplished musicians in diverse musical projects that range from classical music to folk, with rambles into contemporary genres. With Duilleoga, they have decided to combine their experiences and artistic sensibilities to create a unique project: a trio that blends tradition and modernity into a fresh and captivating offering.",
+    "it": "Simone, Beatrice e Simone, nonostante la giovane età, sono già musicisti affermati in progetti diversi, che spaziano dalla musica classica al folk con incursioni nei generi contemporanei. Con Duilleoga hanno deciso di unire esperienze e sensibilità artistiche per dare vita a un progetto unico: un trio che fonde tradizione e modernità in una proposta fresca e coinvolgente."
+   },
+   "url": "https://duilleoga.it",
+   "color": "#7fae86"
+  },
+  {
+   "id": "tcr",
+   "name": "The Cracking Reeds",
+   "img": "img/tcr.webp",
+   "w": 1100,
+   "h": 733,
+   "text": {
+    "en": "The Cracking Reeds blends traditional Irish music with rock and pop influences. Their repertoire will bring you on a journey along the Emerald Isle and will make you dance to wild rhythms and sing timeless songs at the top of your lungs.",
+    "it": "The Cracking Reeds fondono la musica tradizionale irlandese con influenze rock e pop. Il loro repertorio vi porterà in viaggio lungo l’Isola di Smeraldo, facendovi ballare su ritmi scatenati e cantare a squarciagola canzoni senza tempo."
+   },
+   "url": "https://www.thecrackingreeds.band",
+   "color": "#d0714f"
+  },
+  {
+   "id": "bfy",
+   "name": "Bards from Yesterday",
+   "img": "img/bfy.webp",
+   "w": 1100,
+   "h": 1467,
+   "text": {
+    "en": "Bards from Yesterday is a storming young folk rock band which, winking at Scottish and Irish New Trad, is considered one of the most skilled bands on the Italian scene.",
+    "it": "I Bards from Yesterday sono una giovane e travolgente band folk rock che, strizzando l’occhio al New Trad scozzese e irlandese, è considerata tra le più preparate della scena italiana."
+   },
+   "url": "https://bardsfromyesterday.weebly.com/",
+   "color": "#8aa6d1",
+   "focus": "50% 18%"
+  }
+ ],
+ "projectOther": {
+  "id": "other",
+  "name": {
+   "it": "Altri progetti",
+   "en": "Other projects"
+  },
+  "color": "#d9a85b"
+ },
+ "listen": [
+  {
+   "type": "youtube",
+   "project": "duilleoga",
+   "id": "6nkf5T3nwTc",
+   "poster": "img/duilleoga.webp",
+   "meta": {
+    "it": "Parcel of Land · videoclip",
+    "en": "Parcel of Land · music video"
+   },
+   "more": "https://www.youtube.com/watch?v=6nkf5T3nwTc",
+   "moreLabel": {
+    "it": "Guarda su YouTube",
+    "en": "Watch on YouTube"
+   }
+  },
+  {
+   "type": "spotify",
+   "project": "tcr",
+   "id": "79UP2AlcSLvYb2q3vNaztq",
+   "poster": "img/tcr-ep.webp",
+   "meta": {
+    "it": "EP omonimo · 2026 · 5 brani",
+    "en": "Self-titled EP · 2026 · 5 tracks"
+   },
+   "more": "https://open.spotify.com/album/79UP2AlcSLvYb2q3vNaztq",
+   "moreLabel": {
+    "it": "Apri in Spotify",
+    "en": "Open in Spotify"
+   }
+  },
+  {
+   "type": "youtube",
+   "project": "other",
+   "name": "Sunshine Gospel Choir",
+   "id": "UbG7D2JBPTw",
+   "poster": "img/gospel.webp",
+   "meta": {
+    "it": "Biko · con il Sunshine Gospel Choir",
+    "en": "Biko · with the Sunshine Gospel Choir"
+   },
+   "more": "https://www.youtube.com/watch?v=UbG7D2JBPTw",
+   "moreLabel": {
+    "it": "Guarda su YouTube",
+    "en": "Watch on YouTube"
+   }
+  }
+ ],
+ "gear": [
+  {
+   "group": {
+    "it": "Flauti",
+    "en": "Flutes"
+   },
+   "items": [
+    {
+     "name": "D",
+     "maker": "Pol Jezequel"
+    },
+    {
+     "name": "F, E♭, D, C",
+     "maker": "Geert Lejeune",
+     "url": "http://www.geertlejeune.com/"
+    },
+    {
+     "name": "B♭",
+     "maker": "Michael & Pip Grinter",
+     "url": "https://www.grinterflutes.com/"
+    },
+    {
+     "name": "D",
+     "maker": "Matteo Ronchi"
+    }
+   ]
+  },
+  {
+   "group": {
+    "it": "Whistle",
+    "en": "Whistles"
+   },
+   "items": [
+    {
+     "name": "E♭, D, C, F, Low D",
+     "maker": "Colin Goldie",
+     "url": "https://www.colingoldie.de/"
+    }
+   ]
+  },
+  {
+   "group": {
+    "it": "Uilleann pipes",
+    "en": "Uilleann pipes"
+   },
+   "items": [
+    {
+     "name": {
+      "it": "Chanter in concert pitch",
+      "en": "Concert pitch chanter"
+     },
+     "maker": "Andrea Morandini"
+    },
+    {
+     "name": {
+      "it": "Full set in concert pitch",
+      "en": "Concert pitch full set"
+     },
+     "maker": "Fred Morrison",
+     "url": "https://fredmorrison.com/"
+    }
+   ]
+  },
+  {
+   "group": {
+    "it": "Palco",
+    "en": "Stage"
+   },
+   "items": [
+    {
+     "name": {
+      "it": "Microfono wireless",
+      "en": "Wireless microphone"
+     },
+     "maker": "Cloudvocal",
+     "url": "https://cloudvocal.com/"
+    },
+    {
+     "name": {
+      "it": "In-ear monitor",
+      "en": "Custom in-ear monitors"
+     },
+     "maker": "NTS Audio",
+     "url": "https://www.ntsaudio.it/"
+    }
+   ]
+  }
+ ]
+}

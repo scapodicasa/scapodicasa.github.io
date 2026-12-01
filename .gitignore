@@ -1,1 +1,4 @@
 .git-bkp
+.DS_Store
+__pycache__/
+tools/

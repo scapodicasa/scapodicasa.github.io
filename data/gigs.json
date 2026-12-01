@@ -1,0 +1,1290 @@
+{
+ "updated": "2026-12-01",
+ "gigs": [
+  {
+   "date": "2019-02-06",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Manhattan Pub",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2019-03-17",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Lambìc",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2019-06-21",
+   "project": "duilleoga",
+   "city": "Chieri",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festa della Musica",
+   "lat": 45.0132,
+   "lng": 7.821
+  },
+  {
+   "date": "2019-07-11",
+   "project": "duilleoga",
+   "city": "Villastellone",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Piovono Salsicce",
+   "lat": 44.9216,
+   "lng": 7.7453
+  },
+  {
+   "date": "2019-10-05",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Portici di Carta",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2020-01-08",
+   "project": "duilleoga",
+   "city": "Chieri",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Grado Plato",
+   "lat": 45.0132,
+   "lng": 7.821
+  },
+  {
+   "date": "2021-06-21",
+   "project": "duilleoga",
+   "city": "Rivoli",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festa della Musica",
+   "lat": 45.0701,
+   "lng": 7.5338
+  },
+  {
+   "date": "2021-07-04",
+   "project": "duilleoga",
+   "private": true
+  },
+  {
+   "date": "2021-09-18",
+   "project": "duilleoga",
+   "city": "Busto Arsizio",
+   "country": "IT",
+   "prov": "VA",
+   "venue": "Bustofolk",
+   "lat": 45.6141,
+   "lng": 8.855
+  },
+  {
+   "date": "2021-10-08",
+   "project": "duilleoga",
+   "city": "Tesserete",
+   "country": "CH",
+   "venue": "Glenfleadh Irish Village",
+   "lat": 46.0669,
+   "lng": 8.965
+  },
+  {
+   "date": "2021-10-30",
+   "project": "duilleoga",
+   "city": "San Sebastiano da Po",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festival del Cammino",
+   "lat": 45.1665,
+   "lng": 7.9536
+  },
+  {
+   "date": "2021-12-11",
+   "project": "duilleoga",
+   "private": true
+  },
+  {
+   "date": "2022-03-17",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Jumping Jester Pub",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2022-04-20",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2022-05-01",
+   "project": "duilleoga",
+   "city": "Saluggia",
+   "country": "IT",
+   "prov": "VC",
+   "venue": "Saluggia all'aria aperta",
+   "lat": 45.2359,
+   "lng": 8.0112
+  },
+  {
+   "date": "2022-05-15",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Folk Kitchen Festival",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2022-06-17",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Bloomsday Festival",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2022-06-24",
+   "project": "duilleoga",
+   "city": "Lubiana",
+   "country": "SI",
+   "cityEn": "Ljubljana",
+   "venue": "Prulček",
+   "lat": 46.0511,
+   "lng": 14.5051
+  },
+  {
+   "date": "2022-07-02",
+   "project": "duilleoga",
+   "city": "Monaco di Baviera",
+   "country": "DE",
+   "cityEn": "Munich",
+   "venue": "Munich Unplugged Festival",
+   "lat": 48.1372,
+   "lng": 11.5756
+  },
+  {
+   "date": "2022-09-10",
+   "project": "duilleoga",
+   "city": "Castagneto Po",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Folk Festival",
+   "lat": 45.1606,
+   "lng": 7.887
+  },
+  {
+   "date": "2022-10-30",
+   "project": "duilleoga",
+   "city": "San Sebastiano da Po",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festival del Cammino",
+   "lat": 45.1665,
+   "lng": 7.9536
+  },
+  {
+   "date": "2022-11-18",
+   "project": "duilleoga",
+   "city": "Küssnacht",
+   "country": "CH",
+   "venue": "Irish Night",
+   "lat": 47.0856,
+   "lng": 8.4424
+  },
+  {
+   "date": "2023-02-23",
+   "project": "duilleoga",
+   "city": "Alassio",
+   "country": "IT",
+   "prov": "SV",
+   "venue": "Il Barrante",
+   "lat": 44.008,
+   "lng": 8.173
+  },
+  {
+   "date": "2023-03-16",
+   "project": "duilleoga",
+   "city": "Chieri",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "La Nave dei Folli",
+   "lat": 45.0132,
+   "lng": 7.821
+  },
+  {
+   "date": "2023-03-17",
+   "project": "duilleoga",
+   "city": "Montalenghe",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Locanda della Contea",
+   "lat": 45.3377,
+   "lng": 7.8398
+  },
+  {
+   "date": "2023-03-18",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Al Bona",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2023-03-19",
+   "project": "duilleoga",
+   "city": "Carmagnola",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Grand e Gross Brewery Company",
+   "lat": 44.8465,
+   "lng": 7.7181
+  },
+  {
+   "date": "2023-06-24",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Off Topic",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2023-07-16",
+   "project": "duilleoga",
+   "city": "Buttigliera Alta",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festival Internazionale di Musica Celtica",
+   "lat": 45.067,
+   "lng": 7.4368
+  },
+  {
+   "date": "2023-07-21",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Viale O.Mai",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2023-09-09",
+   "project": "duilleoga",
+   "city": "Tesserete",
+   "country": "CH",
+   "venue": "Glenfleadh Irish Village",
+   "lat": 46.0669,
+   "lng": 8.965
+  },
+  {
+   "date": "2023-10-16",
+   "project": "duilleoga",
+   "city": "Pecetto Torinese",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Chiesa dei Batù",
+   "lat": 45.0186,
+   "lng": 7.7486
+  },
+  {
+   "date": "2023-10-31",
+   "project": "duilleoga",
+   "city": "Busto Arsizio",
+   "country": "IT",
+   "prov": "VA",
+   "venue": "Celtic New Year",
+   "lat": 45.6141,
+   "lng": 8.855
+  },
+  {
+   "date": "2023-12-07",
+   "project": "other",
+   "name": "Sunshine Gospel Choir",
+   "city": "Venaria Reale",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Teatro della Concordia",
+   "lat": 45.1325,
+   "lng": 7.6315
+  },
+  {
+   "date": "2023-12-08",
+   "project": "other",
+   "name": "Sunshine Gospel Choir",
+   "city": "Venaria Reale",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Teatro della Concordia",
+   "lat": 45.1325,
+   "lng": 7.6315
+  },
+  {
+   "date": "2023-12-08",
+   "project": "other",
+   "name": "Sunshine Gospel Choir",
+   "city": "Venaria Reale",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Teatro della Concordia",
+   "lat": 45.1325,
+   "lng": 7.6315
+  },
+  {
+   "date": "2024-01-17",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2024-03-09",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "Officine Folk",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2024-03-16",
+   "project": "bfy",
+   "city": "Urbisaglia",
+   "country": "IT",
+   "prov": "MC",
+   "venue": "Urbs Shire",
+   "lat": 43.1972,
+   "lng": 13.3774
+  },
+  {
+   "date": "2024-03-17",
+   "project": "tcr",
+   "city": "Carmagnola",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Grand e Gross Brewery Company",
+   "lat": 44.8465,
+   "lng": 7.7181
+  },
+  {
+   "date": "2024-04-20",
+   "project": "other",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2024-04-21",
+   "project": "other",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2024-04-25",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2024-04-27",
+   "project": "bfy",
+   "city": "Marcallo con Casone",
+   "country": "IT",
+   "prov": "MI",
+   "venue": "Insubria Festival",
+   "lat": 45.4844,
+   "lng": 8.8673
+  },
+  {
+   "date": "2024-05-17",
+   "project": "bfy",
+   "private": true
+  },
+  {
+   "date": "2024-05-26",
+   "project": "tcr",
+   "city": "Montaldo Torinese",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Montaud Festival",
+   "lat": 45.0664,
+   "lng": 7.8509
+  },
+  {
+   "date": "2024-06-08",
+   "project": "duilleoga",
+   "city": "Camignolo",
+   "country": "CH",
+   "venue": "Irish Day",
+   "lat": 46.1046,
+   "lng": 8.9347
+  },
+  {
+   "date": "2024-06-08",
+   "project": "bfy",
+   "city": "Camignolo",
+   "country": "CH",
+   "venue": "Irish Day",
+   "lat": 46.1046,
+   "lng": 8.9347
+  },
+  {
+   "date": "2024-06-19",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2024-07-11",
+   "project": "duilleoga",
+   "city": "Guidonia Montecelio",
+   "country": "IT",
+   "prov": "RM",
+   "venue": "Fairylands",
+   "lat": 41.9998,
+   "lng": 12.7263
+  },
+  {
+   "date": "2024-07-11",
+   "project": "bfy",
+   "city": "Guidonia Montecelio",
+   "country": "IT",
+   "prov": "RM",
+   "venue": "Fairylands",
+   "lat": 41.9998,
+   "lng": 12.7263
+  },
+  {
+   "date": "2024-07-18",
+   "project": "bfy",
+   "city": "Stellata di Bondeno",
+   "country": "IT",
+   "prov": "FE",
+   "venue": "Bundan",
+   "lat": 44.9635,
+   "lng": 11.4115
+  },
+  {
+   "date": "2024-07-27",
+   "project": "duilleoga",
+   "private": true
+  },
+  {
+   "date": "2024-08-03",
+   "project": "bfy",
+   "city": "Sassoferrato",
+   "country": "IT",
+   "prov": "AN",
+   "venue": "Montelago Celtic Festival",
+   "lat": 43.436,
+   "lng": 12.8587
+  },
+  {
+   "date": "2024-08-16",
+   "project": "bfy",
+   "city": "Caminata",
+   "country": "IT",
+   "prov": "PC",
+   "lat": 44.9137,
+   "lng": 9.3061
+  },
+  {
+   "date": "2024-08-17",
+   "project": "other",
+   "name": "Vagabardi",
+   "city": "Calasca-Castiglione",
+   "country": "IT",
+   "prov": "VB",
+   "lat": 46.0038,
+   "lng": 8.1702
+  },
+  {
+   "date": "2024-08-18",
+   "project": "bfy",
+   "city": "Cesenatico",
+   "country": "IT",
+   "prov": "FC",
+   "venue": "Druidia",
+   "lat": 44.1997,
+   "lng": 12.3953
+  },
+  {
+   "date": "2024-08-25",
+   "project": "bfy",
+   "city": "Laion",
+   "country": "IT",
+   "cityEn": "Lajen",
+   "prov": "BZ",
+   "venue": "DingsDo",
+   "lat": 46.6087,
+   "lng": 11.565
+  },
+  {
+   "date": "2024-09-01",
+   "project": "bfy",
+   "city": "Notaresco",
+   "country": "IT",
+   "prov": "TE",
+   "venue": "Abruzzo Irish Festival",
+   "lat": 42.6588,
+   "lng": 13.8942
+  },
+  {
+   "date": "2024-09-05",
+   "project": "bfy",
+   "city": "Modena",
+   "country": "IT",
+   "venue": "Mutina Boica",
+   "lat": 44.646,
+   "lng": 10.9264
+  },
+  {
+   "date": "2024-09-07",
+   "project": "duilleoga",
+   "city": "Tuscania",
+   "country": "IT",
+   "prov": "VT",
+   "venue": "Tuscania Irish Fleadh",
+   "lat": 42.4167,
+   "lng": 11.8757
+  },
+  {
+   "date": "2024-09-08",
+   "project": "duilleoga",
+   "city": "Tuscania",
+   "country": "IT",
+   "prov": "VT",
+   "venue": "Tuscania Irish Fleadh",
+   "lat": 42.4167,
+   "lng": 11.8757
+  },
+  {
+   "date": "2024-09-12",
+   "project": "duilleoga",
+   "city": "Busto Arsizio",
+   "country": "IT",
+   "prov": "VA",
+   "venue": "Busto Folk",
+   "lat": 45.6141,
+   "lng": 8.855
+  },
+  {
+   "date": "2024-09-21",
+   "project": "bfy",
+   "city": "Perugia",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 43.1118,
+   "lng": 12.3885
+  },
+  {
+   "date": "2024-09-22",
+   "project": "bfy",
+   "city": "Perugia",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 43.1118,
+   "lng": 12.3885
+  },
+  {
+   "date": "2024-09-28",
+   "project": "tcr",
+   "city": "Ameno",
+   "country": "IT",
+   "prov": "NO",
+   "venue": "Claddagh Fest",
+   "lat": 45.7889,
+   "lng": 8.4395
+  },
+  {
+   "date": "2024-10-19",
+   "project": "other",
+   "name": "Vagabardi",
+   "private": true
+  },
+  {
+   "date": "2024-11-09",
+   "project": "bfy",
+   "city": "Parma",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.8011,
+   "lng": 10.3283
+  },
+  {
+   "date": "2024-11-10",
+   "project": "bfy",
+   "city": "Parma",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.8011,
+   "lng": 10.3283
+  },
+  {
+   "date": "2025-02-01",
+   "project": "bfy",
+   "city": "Rimini",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.0608,
+   "lng": 12.5652
+  },
+  {
+   "date": "2025-02-02",
+   "project": "bfy",
+   "city": "Rimini",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.0608,
+   "lng": 12.5652
+  },
+  {
+   "date": "2025-02-07",
+   "project": "bfy",
+   "city": "Rimini",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.0608,
+   "lng": 12.5652
+  },
+  {
+   "date": "2025-02-08",
+   "project": "bfy",
+   "city": "Rimini",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 44.0608,
+   "lng": 12.5652
+  },
+  {
+   "date": "2025-03-07",
+   "project": "duilleoga",
+   "city": "Saint-Cyprien",
+   "country": "FR",
+   "venue": "Le Festival des Nuits Celtiques",
+   "lat": 42.6186,
+   "lng": 3.0064
+  },
+  {
+   "date": "2025-03-08",
+   "project": "duilleoga",
+   "city": "Saint-Cyprien",
+   "country": "FR",
+   "venue": "Le Festival des Nuits Celtiques",
+   "lat": 42.6186,
+   "lng": 3.0064
+  },
+  {
+   "date": "2025-03-14",
+   "project": "bfy",
+   "city": "Torre San Patrizio",
+   "country": "IT",
+   "prov": "FM",
+   "venue": "Festa di San Patrizio",
+   "lat": 43.1842,
+   "lng": 13.6076
+  },
+  {
+   "date": "2025-03-16",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit of Ireland",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2025-03-17",
+   "project": "bfy",
+   "city": "Lecco",
+   "country": "IT",
+   "venue": "The Shamrock's St. Patrick's Day",
+   "lat": 45.8553,
+   "lng": 9.3937
+  },
+  {
+   "date": "2025-03-22",
+   "project": "bfy",
+   "city": "Colzate",
+   "country": "IT",
+   "prov": "BG",
+   "venue": "Santuario di San Patrizio",
+   "lat": 45.816,
+   "lng": 9.8561
+  },
+  {
+   "date": "2025-04-05",
+   "project": "bfy",
+   "city": "Omegna",
+   "country": "IT",
+   "prov": "VB",
+   "venue": "St. Patrick On The Cusio",
+   "lat": 45.8756,
+   "lng": 8.4089
+  },
+  {
+   "date": "2025-04-09",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2025-04-26",
+   "project": "bfy",
+   "city": "Marcallo con Casone",
+   "country": "IT",
+   "prov": "MI",
+   "venue": "Insubria Festival",
+   "lat": 45.4844,
+   "lng": 8.8673
+  },
+  {
+   "date": "2025-05-09",
+   "project": "duilleoga",
+   "city": "None",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Midgard Pub",
+   "lat": 44.9323,
+   "lng": 7.5412
+  },
+  {
+   "date": "2025-06-06",
+   "project": "bfy",
+   "city": "Mandello del Lario",
+   "country": "IT",
+   "prov": "LC",
+   "venue": "Maggiana",
+   "lat": 45.9173,
+   "lng": 9.3196
+  },
+  {
+   "date": "2025-06-07",
+   "project": "bfy",
+   "city": "Mandello del Lario",
+   "country": "IT",
+   "prov": "LC",
+   "venue": "Maggiana",
+   "lat": 45.9173,
+   "lng": 9.3196
+  },
+  {
+   "date": "2025-06-13",
+   "project": "bfy",
+   "city": "Novate Milanese",
+   "country": "IT",
+   "prov": "MI",
+   "venue": "Musiche e Danze dal Mondo",
+   "lat": 45.5325,
+   "lng": 9.135
+  },
+  {
+   "date": "2025-06-21",
+   "project": "bfy",
+   "city": "Lanzo Torinese",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Elffest",
+   "lat": 45.2723,
+   "lng": 7.4766
+  },
+  {
+   "date": "2025-07-04",
+   "project": "bfy",
+   "city": "Teuillac",
+   "country": "FR",
+   "venue": "Celti'Teuillac",
+   "lat": 45.0958,
+   "lng": -0.5389
+  },
+  {
+   "date": "2025-07-06",
+   "project": "duilleoga",
+   "city": "Courmayeur",
+   "country": "IT",
+   "prov": "AO",
+   "venue": "Celtica",
+   "lat": 45.7931,
+   "lng": 6.9722
+  },
+  {
+   "date": "2025-07-11",
+   "project": "duilleoga",
+   "city": "Cugnoli",
+   "country": "IT",
+   "prov": "PE",
+   "venue": "Ostinato Irlandese",
+   "lat": 42.3082,
+   "lng": 13.9333
+  },
+  {
+   "date": "2025-07-12",
+   "project": "duilleoga",
+   "city": "Guidonia Montecelio",
+   "country": "IT",
+   "prov": "RM",
+   "venue": "Fairylands",
+   "lat": 41.9998,
+   "lng": 12.7263
+  },
+  {
+   "date": "2025-07-26",
+   "project": "bfy",
+   "city": "Passo delle Erbe",
+   "country": "IT",
+   "prov": "BZ",
+   "venue": "Bal dles Stries",
+   "lat": 46.6796,
+   "lng": 11.7718
+  },
+  {
+   "date": "2025-07-31",
+   "project": "bfy",
+   "city": "Fivizzano",
+   "country": "IT",
+   "prov": "MS",
+   "venue": "Festival Irlandese",
+   "lat": 44.2368,
+   "lng": 10.1228
+  },
+  {
+   "date": "2025-08-01",
+   "project": "bfy",
+   "city": "Fivizzano",
+   "country": "IT",
+   "prov": "MS",
+   "venue": "Festival Irlandese",
+   "lat": 44.2368,
+   "lng": 10.1228
+  },
+  {
+   "date": "2025-08-02",
+   "project": "bfy",
+   "city": "Fivizzano",
+   "country": "IT",
+   "prov": "MS",
+   "venue": "Festival Irlandese",
+   "lat": 44.2368,
+   "lng": 10.1228
+  },
+  {
+   "date": "2025-08-03",
+   "project": "bfy",
+   "city": "Fivizzano",
+   "country": "IT",
+   "prov": "MS",
+   "venue": "Festival Irlandese",
+   "lat": 44.2368,
+   "lng": 10.1228
+  },
+  {
+   "date": "2025-08-24",
+   "project": "bfy",
+   "city": "Cismon del Grappa",
+   "country": "IT",
+   "prov": "VI",
+   "venue": "Brintaal · Bosco delle Fontane",
+   "lat": 45.92,
+   "lng": 11.729
+  },
+  {
+   "date": "2025-08-31",
+   "project": "bfy",
+   "city": "Notaresco",
+   "country": "IT",
+   "prov": "TE",
+   "venue": "Abruzzo Irish Festival",
+   "lat": 42.6588,
+   "lng": 13.8942
+  },
+  {
+   "date": "2025-09-06",
+   "project": "tcr",
+   "city": "Settimo Rottaro",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Axa Briga",
+   "lat": 45.4049,
+   "lng": 7.9923
+  },
+  {
+   "date": "2025-09-20",
+   "project": "bfy",
+   "city": "Carugate",
+   "country": "IT",
+   "prov": "MI",
+   "venue": "Comunità in Festa",
+   "lat": 45.5496,
+   "lng": 9.3385
+  },
+  {
+   "date": "2025-09-24",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2025-09-28",
+   "project": "duilleoga",
+   "city": "Pecetto Torinese",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Piazzale delle Ciliegie",
+   "lat": 45.0186,
+   "lng": 7.7486
+  },
+  {
+   "date": "2025-11-14",
+   "project": "bfy",
+   "city": "Brescia",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 45.5399,
+   "lng": 10.2191
+  },
+  {
+   "date": "2025-11-15",
+   "project": "bfy",
+   "city": "Brescia",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 45.5399,
+   "lng": 10.2191
+  },
+  {
+   "date": "2025-11-16",
+   "project": "bfy",
+   "city": "Brescia",
+   "country": "IT",
+   "venue": "Festival Irlandese",
+   "lat": 45.5399,
+   "lng": 10.2191
+  },
+  {
+   "date": "2026-02-07",
+   "project": "duilleoga",
+   "city": "Asti",
+   "country": "IT",
+   "venue": "Diavolo Rosso",
+   "lat": 44.8995,
+   "lng": 8.205
+  },
+  {
+   "date": "2026-03-07",
+   "project": "tcr",
+   "city": "Briga Novarese",
+   "country": "IT",
+   "prov": "NO",
+   "venue": "St. Patrick's Day Festival",
+   "lat": 45.7315,
+   "lng": 8.4515
+  },
+  {
+   "date": "2026-03-13",
+   "project": "duilleoga",
+   "city": "Cumiana",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "St. Patrick's Festival",
+   "lat": 44.9827,
+   "lng": 7.3742
+  },
+  {
+   "date": "2026-03-14",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2026-03-17",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Ireland Week",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2026-03-21",
+   "project": "duilleoga",
+   "city": "None",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Midgard Pub",
+   "lat": 44.9323,
+   "lng": 7.5412
+  },
+  {
+   "date": "2026-03-25",
+   "project": "duilleoga",
+   "city": "Milano",
+   "country": "IT",
+   "cityEn": "Milan",
+   "venue": "Spirit de Milan",
+   "lat": 45.4666,
+   "lng": 9.1906
+  },
+  {
+   "date": "2026-04-18",
+   "project": "bfy",
+   "city": "Vercelli",
+   "country": "IT",
+   "venue": "Vercellae Hospitalis",
+   "lat": 45.324,
+   "lng": 8.4232
+  },
+  {
+   "date": "2026-04-24",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-04-25",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-04-26",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-05-01",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-05-02",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-05-03",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2026-06-05",
+   "project": "bfy",
+   "city": "Crevoladossola",
+   "country": "IT",
+   "prov": "VB",
+   "venue": "Ricordando Davide",
+   "lat": 46.1562,
+   "lng": 8.3035
+  },
+  {
+   "date": "2026-06-17",
+   "project": "duilleoga",
+   "city": "Torino",
+   "country": "IT",
+   "cityEn": "Turin",
+   "venue": "I Concerti di Santa Pelagia",
+   "lat": 45.0733,
+   "lng": 7.6807
+  },
+  {
+   "date": "2026-06-27",
+   "project": "bfy",
+   "city": "Clusone",
+   "country": "IT",
+   "prov": "BG",
+   "venue": "Orobica Celtic Festival",
+   "lat": 45.891,
+   "lng": 9.9483
+  },
+  {
+   "date": "2026-07-05",
+   "project": "duilleoga",
+   "city": "Courmayeur",
+   "country": "IT",
+   "prov": "AO",
+   "venue": "Celtica",
+   "lat": 45.7931,
+   "lng": 6.9722
+  },
+  {
+   "date": "2026-07-18",
+   "project": "other",
+   "city": "Aosta",
+   "country": "IT",
+   "lat": 45.7376,
+   "lng": 7.3201
+  },
+  {
+   "date": "2026-07-19",
+   "project": "bfy",
+   "city": "Buttigliera Alta",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Festival Internazionale di Musica Celtica",
+   "lat": 45.067,
+   "lng": 7.4368
+  },
+  {
+   "date": "2026-08-22",
+   "project": "bfy",
+   "city": "Nazzano",
+   "country": "IT",
+   "prov": "RM",
+   "venue": "Tiber Celtic Fest",
+   "lat": 42.2285,
+   "lng": 12.5971
+  },
+  {
+   "date": "2026-08-29",
+   "project": "bfy",
+   "city": "Teramo",
+   "country": "IT",
+   "venue": "Abruzzo Irish Festival",
+   "lat": 42.6591,
+   "lng": 13.7
+  },
+  {
+   "date": "2026-08-30",
+   "project": "bfy",
+   "city": "Teramo",
+   "country": "IT",
+   "venue": "Abruzzo Irish Festival",
+   "lat": 42.6591,
+   "lng": 13.7
+  },
+  {
+   "date": "2026-09-05",
+   "project": "bfy",
+   "city": "Settimo Rottaro",
+   "country": "IT",
+   "prov": "TO",
+   "venue": "Axa Briga",
+   "lat": 45.4049,
+   "lng": 7.9923
+  },
+  {
+   "date": "2026-09-06",
+   "project": "bfy",
+   "city": "Sulzano",
+   "country": "IT",
+   "prov": "BS",
+   "venue": "Mabon Festival",
+   "lat": 45.6904,
+   "lng": 10.1001
+  },
+  {
+   "date": "2026-10-03",
+   "project": "bfy",
+   "private": true
+  },
+  {
+   "date": "2026-10-03",
+   "project": "bfy",
+   "city": "Rivanazzano Terme",
+   "country": "IT",
+   "prov": "PV",
+   "venue": "Riva Celtica",
+   "lat": 44.9299,
+   "lng": 9.0162
+  },
+  {
+   "date": "2026-10-31",
+   "project": "duilleoga",
+   "city": "Mondavio",
+   "country": "IT",
+   "prov": "PU",
+   "venue": "Samhain Celtic Festival",
+   "lat": 43.6746,
+   "lng": 12.969
+  },
+  {
+   "date": "2027-06-11",
+   "project": "duilleoga",
+   "city": "Provenza",
+   "country": "FR",
+   "cityEn": "Provence",
+   "venue": "TBA"
+  }
+ ]
+}
