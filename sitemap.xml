@@ -2,16 +2,100 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://simonecapodicasa.music/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/"/>
   </url>
   <url>
     <loc>https://simonecapodicasa.music/en/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/ascolta/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/ascolta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/listen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/ascolta/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/listen/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/ascolta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/listen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/ascolta/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/progetti/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/progetti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/progetti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/projects/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/progetti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/progetti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/concerti/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/concerti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/concerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/concerti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/concerts/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/concerti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/concerts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/concerti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/strumenti/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/gear/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/strumenti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/gear/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/strumenti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/gear/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/strumenti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/bio/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/bio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/bio/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/about/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/bio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/bio/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/contatti/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/contatti/"/>
+  </url>
+  <url>
+    <loc>https://simonecapodicasa.music/en/contact/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/contatti/"/>
   </url>
 </urlset>

@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lang = document.documentElement.lang === 'en' ? 'en' : 'it';
-const BASE = document.documentElement.dataset.base || '';
+const BASE = '/';
 const t = v => (v && typeof v === 'object') ? (v[lang] ?? v.it) : v;
 const UI = {
   it: { n: { concerts: ['concerto', 'concerti'], cities: ['città', 'città'], countries: ['paese', 'paesi'] }, all: 'Tutti', showall: n => `Mostra tutti (${n})`, inyear: y => y === 'all' ? 'Tutti gli anni' : `Nel ${y}`, details: 'Dettagli', more: 'Scopri di più', playVideo: 'Guarda il video', playAlbum: 'Ascolta il disco', none: 'Nessun concerto con questi filtri.', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu',
@@ -58,12 +58,6 @@ burger.addEventListener('click', () => {
 document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', closeMenu));
 addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
-const links = [...document.querySelectorAll('#menu a')];
-const spy = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
-}), { rootMargin: '-45% 0px -50% 0px' });
-document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
-
 const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 document.querySelectorAll('.reveal').forEach(el => rv.observe(el));
 $('#year').textContent = new Date().getFullYear();
@@ -78,16 +72,19 @@ function renderListen() {
     const p = projById(m.project);
     const who = m.name || pname(p);
     const label = `${who} · ${t(m.meta)}`;
-    return `<div>
-      <button class="video" type="button" data-i="${i}" aria-label="${esc((m.type === 'spotify' ? u().playAlbum : u().playVideo) + ': ' + label)}">
+    return `<article class="project">
+      <figure><button class="video" type="button" data-i="${i}" aria-label="${esc((m.type === 'spotify' ? u().playAlbum : u().playVideo) + ': ' + label)}">
         ${m.poster ? `<img src="${esc(BASE + m.poster)}" alt="" loading="lazy">` : '<span class="poster-type" aria-hidden="true"></span>'}${PLAY}
-        <span class="cap"><b>${esc(who)}</b><span>${esc(t(m.meta))}</span></span>
-      </button>
-      <div class="vfoot"><span></span><a href="${esc(m.more)}">${esc(t(m.moreLabel))} →</a></div>
-    </div>`;
+      </button></figure>
+      <div class="body">
+        <h3>${esc(who)}</h3>
+        <p>${esc(t(m.meta))}</p>
+        <a class="more" href="${esc(m.more)}">${esc(t(m.moreLabel))} <span aria-hidden="true">→</span></a>
+      </div>
+    </article>`;
   }).join('');
 }
-$('#videos').addEventListener('click', e => {
+$('#videos')?.addEventListener('click', e => {
   const b = e.target.closest('button.video'); if (!b) return;
   const m = C.listen[+b.dataset.i];
   const f = document.createElement('iframe');
@@ -106,28 +103,6 @@ $('#videos').addEventListener('click', e => {
   b.replaceWith(f);
   f.focus();
 });
-
-function renderProjects() {
-  $('#project-list').innerHTML = C.projects.map(p => `
-    <article class="project">
-      <figure><img src="${esc(BASE + p.img)}" alt="${esc(p.name)}" width="${+p.w}" height="${+p.h}" loading="lazy"${p.focus ? ` style="object-position:${esc(p.focus)}"` : ''}></figure>
-      <div class="body">
-        <h3>${esc(p.name)}</h3>
-        <p>${esc(t(p.text))}</p>
-        <a class="more" href="${esc(p.url)}">${esc(u().more)} <span aria-hidden="true">→</span></a>
-      </div>
-    </article>`).join('');
-  const track = $('#project-list'), cards = [...track.children];
-  $('#pager').innerHTML = cards.map((c, i) => `<button type="button" aria-label="${esc(C.projects[i].name)}" aria-current="${i === 0}"><i></i></button>`).join('');
-  const dots = [...$('#pager').children];
-  dots.forEach((d, i) => d.addEventListener('click', () => track.scrollTo({ left: cards[i].offsetLeft - track.offsetLeft - (track.clientWidth - cards[i].clientWidth) / 2, behavior: 'smooth' })));
-  track.onscroll = () => {
-    const mid = track.scrollLeft + track.clientWidth / 2;
-    let best = 0, bd = 1e9;
-    cards.forEach((c, i) => { const d = Math.abs(c.offsetLeft - track.offsetLeft + c.clientWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
-    dots.forEach((d, i) => d.setAttribute('aria-current', String(i === best)));
-  };
-}
 
 function renderUpcoming() {
   const today = new Date().toISOString().slice(0, 10);
@@ -189,8 +164,8 @@ function renderFilters() {
   const projs = [...C.projects, C.projectOther].filter(p => C.past.some(g => g.project === p.id));
   $('#legend').innerHTML = projs.map(p => `<button type="button" data-p="${esc(p.id)}" aria-pressed="${!hidden.has(p.id)}"><i class="dot" style="background:${esc(p.color)}"></i>${esc(pname(p))}</button>`).join('');
 }
-$('#years').addEventListener('click', e => { const b = e.target.closest('[data-y]'); if (!b) return; year = b.dataset.y; renderFilters(); renderGigs(true); });
-$('#legend').addEventListener('click', e => {
+$('#years')?.addEventListener('click', e => { const b = e.target.closest('[data-y]'); if (!b) return; year = b.dataset.y; renderFilters(); renderGigs(true); });
+$('#legend')?.addEventListener('click', e => {
   const b = e.target.closest('[data-p]'); if (!b) return;
   hidden.has(b.dataset.p) ? hidden.delete(b.dataset.p) : hidden.add(b.dataset.p);
   renderFilters(); renderGigs(true);
@@ -246,8 +221,8 @@ function drawMarkers(fit) {
   }
 
 }
-$('#showall').addEventListener('click', () => $('#gig-panel').classList.remove('clip'));
-$('#giglist').addEventListener('click', e => {
+$('#showall')?.addEventListener('click', () => $('#gig-panel').classList.remove('clip'));
+$('#giglist')?.addEventListener('click', e => {
   const b = e.target.closest('[data-k]'); if (!b) return;
   document.querySelectorAll('#giglist button.sel').forEach(x => x.classList.remove('sel'));
   b.classList.add('sel');
@@ -258,7 +233,12 @@ $('#giglist').addEventListener('click', e => {
   map.once('moveend', () => m.openPopup());
 });
 
-function renderAll() { renderListen(); renderProjects(); renderUpcoming(); renderGear(); renderFilters(); if (C.past) renderGigs(false); }
+function renderAll() {
+  if ($('#videos')) renderListen();
+  if ($('#upcoming')) renderUpcoming();
+  if ($('#gear-list')) renderGear();
+  if (mapwrap) { renderFilters(); renderGigs(false); }
+}
 
 let mapLoading = null;
 function loadMap() {
@@ -277,16 +257,16 @@ function loadMap() {
   return mapLoading;
 }
 
-Promise.all(['data/content.json', 'data/gigs.json'].map(f => fetch(BASE + f).then(r => r.json())))
+if (['#videos', '#upcoming', '#gear-list', '#map'].some(s => $(s))) Promise.all(['data/content.json', 'data/gigs.json'].map(f => fetch(BASE + f).then(r => r.json())))
   .then(([content, gigData]) => {
     C = content;
     const today = new Date().toISOString().slice(0, 10);
     C.past = gigData.gigs.filter(g => g.date < today);
     C.upcoming = gigData.gigs.filter(g => g.date >= today);
     renderAll();
-    renderGigs(false);
+    if (!mapwrap) return;
     const near = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { near.disconnect(); loadMap(); } }, { rootMargin: '900px 0px' });
     near.observe(mapwrap);
   })
-  .catch(err => { console.error(err); $('#gigshead').textContent = lang === 'en' ? 'Could not load the data.' : 'Errore nel caricamento dei dati.'; });
+  .catch(err => { console.error(err); if ($('#gigshead')) $('#gigshead').textContent = lang === 'en' ? 'Could not load the data.' : 'Errore nel caricamento dei dati.'; });
 }

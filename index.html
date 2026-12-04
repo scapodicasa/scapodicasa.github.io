@@ -10,13 +10,12 @@
 <link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/">
 <link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/">
 <script>
-(function(){try{
-  if(/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent))return;
-  var p=localStorage.getItem('lang');
+(function(){var h={"#listen":["/ascolta/","/en/listen/"],"#projects":["/progetti/","/en/projects/"],"#gigs":["/concerti/","/en/concerts/"],"#gear":["/strumenti/","/en/gear/"],"#bio":["/bio/","/en/about/"],"#contact":["/contatti/","/en/contact/"]}[location.hash],p;try{
+  if(!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)){p=localStorage.getItem('lang');
   if(!p){var l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(x){return String(x).toLowerCase()});
-    var h=l.filter(function(x){return x.indexOf('it')===0||x.indexOf('en')===0})[0];p=h&&h.indexOf('it')===0?'it':'en'}
-  if(p==='en')location.replace('en/'+location.hash);
-}catch(e){}})();
+    var x=l.filter(function(x){return x.indexOf('it')===0||x.indexOf('en')===0})[0];p=x&&x.indexOf('it')===0?'it':'en'}}
+}catch(e){}
+var u=p==='en'?(h?h[1]:'/en/'):h&&h[0];if(u)location.replace(u);})();
 </script>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simonecapodicasa.music/">
@@ -31,13 +30,13 @@
 <meta property="og:site_name" content="Simone Capodicasa">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#100d0b">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/im-fell-great-primer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/im-fell-great-primer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Simone Capodicasa","url":"https://simonecapodicasa.music/","image":"https://simonecapodicasa.music/img/og.jpg",
  "jobTitle":"Musicista: flauto irlandese e uilleann pipes",
@@ -49,130 +48,43 @@
 
 <nav class="nav" id="nav" aria-label="Principale">
   <div class="wrap">
-    <a class="brand" href="#top">Simone Capodicasa</a>
+    <a class="brand" href="/">Simone Capodicasa</a>
     <ul class="menu" id="menu">
-      <li><a href="#listen">Ascolta</a></li>
-      <li><a href="#projects">Progetti</a></li>
-      <li><a href="#gigs">Concerti</a></li>
-      <li><a href="#gear">Strumenti</a></li>
-      <li><a href="#bio">Bio</a></li>
-      <li><a href="#contact">Contatti</a></li>
+      <li><a href="/ascolta/">Ascolta</a></li>
+      <li><a href="/progetti/">Progetti</a></li>
+      <li><a href="/concerti/">Concerti</a></li>
+      <li><a href="/strumenti/">Strumenti</a></li>
+      <li><a href="/bio/">Bio</a></li>
+      <li><a href="/contatti/">Contatti</a></li>
     </ul>
     <div class="lang" aria-label="Lingua">
-      <a href="./" hreflang="it" lang="it" aria-current="true">IT</a>
-      <a href="en/" hreflang="en" lang="en" aria-current="false">EN</a>
+      <a href="/" hreflang="it" lang="it" aria-current="true">IT</a>
+      <a href="/en/" hreflang="en" lang="en" aria-current="false">EN</a>
     </div>
     <button class="burger" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span></button>
   </div>
 </nav>
 
-<header class="hero" id="top">
-  <picture>
-    <source media="(max-width: 700px) and (orientation: portrait)" srcset="img/hero-portrait.webp">
-    <source srcset="img/hero-1100.webp 1100w, img/hero-2000.webp 2000w" sizes="100vw">
-    <img src="img/hero-2000.webp" alt="Simone Capodicasa seduto a un tavolo di legno con i suoi flauti" width="2000" height="1333" fetchpriority="high">
-  </picture>
-  <div class="wrap">
-    <h1>Simone <em>Capodicasa</em></h1>
-    <p>Flauto irlandese e uilleann pipes.</p>
-    <div class="cta">
-      <a class="btn primary" href="#listen"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Ascolta</span></a>
-      <a class="btn ghost" href="#gigs">Prossime date</a>
-    </div>
-  </div>
-</header>
-
 <main>
-  <section class="band" id="listen">
+  <header class="hero" id="top">
+    <picture>
+      <source media="(max-width: 700px) and (orientation: portrait)" srcset="/img/hero-portrait.webp">
+      <source srcset="/img/hero-1100.webp 1100w, /img/hero-2000.webp 2000w" sizes="100vw">
+      <img src="/img/hero-2000.webp" alt="Simone Capodicasa seduto a un tavolo di legno con i suoi flauti" width="2000" height="1333" fetchpriority="high">
+    </picture>
     <div class="wrap">
-      <div class="head reveal">
-        <div>
-          <h2>Ascolta</h2>
-        </div>
-      </div>
-      <div class="videos reveal" id="videos"><!--gen--><div><a class="video" href="https://www.youtube.com/watch?v=6nkf5T3nwTc" target="_blank" rel="noopener noreferrer" aria-label="Guarda il video: Duilleoga · Parcel of Land · videoclip"><img src="img/duilleoga.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></span><span class="cap"><b>Duilleoga</b><span>Parcel of Land · videoclip</span></span></a><div class="vfoot"><span></span><a href="https://www.youtube.com/watch?v=6nkf5T3nwTc" target="_blank" rel="noopener noreferrer">Guarda su YouTube →</a></div></div><div><a class="video" href="https://open.spotify.com/album/79UP2AlcSLvYb2q3vNaztq" target="_blank" rel="noopener noreferrer" aria-label="Ascolta il disco: The Cracking Reeds · EP omonimo · 2026 · 5 brani"><img src="img/tcr-ep.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></span><span class="cap"><b>The Cracking Reeds</b><span>EP omonimo · 2026 · 5 brani</span></span></a><div class="vfoot"><span></span><a href="https://open.spotify.com/album/79UP2AlcSLvYb2q3vNaztq" target="_blank" rel="noopener noreferrer">Apri in Spotify →</a></div></div><div><a class="video" href="https://www.youtube.com/watch?v=UbG7D2JBPTw" target="_blank" rel="noopener noreferrer" aria-label="Guarda il video: Sunshine Gospel Choir · Biko · con il Sunshine Gospel Choir"><img src="img/gospel.webp" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></span><span class="cap"><b>Sunshine Gospel Choir</b><span>Biko · con il Sunshine Gospel Choir</span></span></a><div class="vfoot"><span></span><a href="https://www.youtube.com/watch?v=UbG7D2JBPTw" target="_blank" rel="noopener noreferrer">Guarda su YouTube →</a></div></div><!--/gen--></div>
-    </div>
-  </section>
-
-  <section class="band tone-b" id="projects">
-    <div class="wrap">
-      <div class="head reveal">
-        <div>
-          <h2>Progetti</h2>
-        </div>
-      </div>
-      <div class="projects" id="project-list"><!--gen--><article class="project"><figure><img src="img/duilleoga.webp" alt="Duilleoga" width="1100" height="733" loading="lazy"></figure><div class="body"><h3>Duilleoga</h3><p>Simone, Beatrice e Simone, nonostante la giovane età, sono già musicisti affermati in progetti diversi, che spaziano dalla musica classica al folk con incursioni nei generi contemporanei. Con Duilleoga hanno deciso di unire esperienze e sensibilità artistiche per dare vita a un progetto unico: un trio che fonde tradizione e modernità in una proposta fresca e coinvolgente.</p><a class="more" href="https://duilleoga.it" target="_blank" rel="noopener noreferrer">Scopri di più <span aria-hidden="true">→</span></a></div></article><article class="project"><figure><img src="img/tcr.webp" alt="The Cracking Reeds" width="1100" height="733" loading="lazy"></figure><div class="body"><h3>The Cracking Reeds</h3><p>The Cracking Reeds fondono la musica tradizionale irlandese con influenze rock e pop. Il loro repertorio vi porterà in viaggio lungo l’Isola di Smeraldo, facendovi ballare su ritmi scatenati e cantare a squarciagola canzoni senza tempo.</p><a class="more" href="https://www.thecrackingreeds.band" target="_blank" rel="noopener noreferrer">Scopri di più <span aria-hidden="true">→</span></a></div></article><article class="project"><figure><img src="img/bfy.webp" alt="Bards from Yesterday" width="1100" height="1467" loading="lazy" style="object-position:50% 18%"></figure><div class="body"><h3>Bards from Yesterday</h3><p>I Bards from Yesterday sono una giovane e travolgente band folk rock che, strizzando l’occhio al New Trad scozzese e irlandese, è considerata tra le più preparate della scena italiana.</p><a class="more" href="https://bardsfromyesterday.weebly.com/" target="_blank" rel="noopener noreferrer">Scopri di più <span aria-hidden="true">→</span></a></div></article><!--/gen--></div>
-      <div class="pager" id="pager"></div>
-    </div>
-  </section>
-
-  <section class="band" id="gigs">
-    <div class="wrap">
-      <div class="head reveal">
-        <h2>Concerti</h2>
-      </div>
-      <ol class="upcoming reveal" id="upcoming"><!--gen--><li><div class="when"><b>11</b><span>giu 2027</span></div><div class="where"><b>Provenza (Francia)</b><span><i class="dot" style="background:#7fae86"></i>Duilleoga · TBA</span></div><a class="btn ghost" href="https://duilleoga.it" target="_blank" rel="noopener noreferrer">Dettagli</a></li><!--/gen--></ol>
-
-      <div class="mapblock reveal">
-        <h3>Dove ho suonato</h3>
-        <div class="stats" id="stats" aria-live="polite"></div>
-        <div class="chips" id="years" role="group" aria-label="Filtra per anno"></div>
-        <div class="legend" id="legend" role="group" aria-label="Filtra per progetto"></div>
-        <div class="mapgrid">
-          <div class="mapwrap" id="mapwrap">
-            <div id="map" role="region" aria-label="Mappa dei concerti"></div>
-            <button class="unlock" id="unlock" type="button"><span>Tocca per esplorare la mappa</span></button>
-            <button class="lockbtn" id="lock" type="button">Fine</button>
-          </div>
-          <div class="gigs clip" id="gig-panel">
-            <header id="gigshead"></header>
-            <ol id="giglist"></ol>
-            <button class="showall" id="showall" type="button"></button>
-          </div>
-        </div>
+      <h1>Simone <em>Capodicasa</em></h1>
+      <p>Flauto irlandese e uilleann pipes.</p>
+      <div class="cta">
+        <a class="btn primary" href="/ascolta/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Ascolta</span></a>
+        <a class="btn ghost" href="/concerti/">Prossime date</a>
       </div>
     </div>
-  </section>
-
-  <section class="band tone-c" id="gear">
-    <div class="wrap">
-      <div class="head reveal">
-        <div>
-          <h2>Strumenti</h2>
-        </div>
-      </div>
-      <div class="gear reveal" id="gear-list"><!--gen--><section><h3>Flauti</h3><ul><li><b>D</b><span>Pol Jezequel</span></li><li><b>F, E♭, D, C</b><a href="http://www.geertlejeune.com/" target="_blank" rel="noopener noreferrer">Geert Lejeune</a></li><li><b>B♭</b><a href="https://www.grinterflutes.com/" target="_blank" rel="noopener noreferrer">Michael &amp; Pip Grinter</a></li><li><b>D</b><span>Matteo Ronchi</span></li></ul></section><section><h3>Whistle</h3><ul><li><b>E♭, D, C, F, Low D</b><a href="https://www.colingoldie.de/" target="_blank" rel="noopener noreferrer">Colin Goldie</a></li></ul></section><section><h3>Uilleann pipes</h3><ul><li><b>Chanter in concert pitch</b><span>Andrea Morandini</span></li><li><b>Full set in concert pitch</b><a href="https://fredmorrison.com/" target="_blank" rel="noopener noreferrer">Fred Morrison</a></li></ul></section><section><h3>Palco</h3><ul><li><b>Microfono wireless</b><a href="https://cloudvocal.com/" target="_blank" rel="noopener noreferrer">Cloudvocal</a></li><li><b>In-ear monitor</b><a href="https://www.ntsaudio.it/" target="_blank" rel="noopener noreferrer">NTS Audio</a></li></ul></section><!--/gen--></div>
-    </div>
-  </section>
-
-  <section class="band" id="bio">
-    <div class="wrap bio">
-      <figure class="reveal"><img src="img/hero-portrait.webp" alt="Simone Capodicasa guarda i suoi flauti sul tavolo" width="900" height="1350" loading="lazy"></figure>
-      <div class="reveal">
-        <h2 style="margin-bottom:24px">Bio</h2>
-        <blockquote>A sedici anni, un concerto dal vivo ha cambiato tutto.</blockquote>
-        <p>Stregato fin da bambino dal suono del flauto, ha studiato flauto traverso classico. A sedici anni è successo qualcosa: ha assistito a un concerto dal vivo dei Chieftains, e questo ha cambiato il suo modo di intendere la musica.</p>
-        <p>Negli anni Simone ha approfondito lo studio del flauto in legno e delle tecniche e dello stile propri della musica irlandese. Più di recente ha aggiunto alle sue competenze anche le uilleann pipes, diventando un musicista versatile.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band tone-b contact" id="contact">
-    <div class="wrap reveal">
-      <h2>Contattami</h2>
-      <p class="lead" style="margin-inline:auto">Suono flauto irlandese, whistle e uilleann pipes in studio e dal vivo. Sono disponibile per registrazioni, concerti ed eventi speciali, e per collaborazioni musicali di ogni tipo. Raccontami il tuo progetto: ti rispondo volentieri.</p>
-      <a class="mail" id="mail" data-m="Y2lzdW0uYXNhY2lkb3BhY2Vub21pc0Bnbmlrb29i" href="#contact" hidden></a>
-      <noscript><p class="note">Attiva JavaScript per vedere l’indirizzo email, oppure scrivimi sui social qui sotto.</p></noscript>
-      <div class="social">
-        <a href="https://www.instagram.com/cheip/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" style="fill:none;stroke:var(--ink)"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
-        <a href="https://www.facebook.com/homechief/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.2h2.4l.4-2.9h-2.8V9.1c0-.8.3-1.4 1.4-1.4h1.5V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.2H8.2v2.9h2.4V21z"/></svg></a>
-      </div>
-    </div>
-  </section>
+  </header>
 </main>
 
 <footer>© <span id="year">2026</span> Simone Capodicasa<br><span class="credits">Foto: Filippo De Dionigi, Alessio Morabito · Immagine del video “Biko”: Sunshine Gospel Choir</span></footer>
 
-<script src="app.js"></script>
+<script src="/app.js"></script>
 </body>
 </html>

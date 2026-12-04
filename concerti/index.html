@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concerti · Simone Capodicasa</title>
+<meta name="description" content="Prossime date e mappa dei concerti con Duilleoga, The Cracking Reeds e Bards from Yesterday, in Italia e in Europa.">
+<link rel="canonical" href="https://simonecapodicasa.music/concerti/">
+<link rel="alternate" hreflang="it" href="https://simonecapodicasa.music/concerti/">
+<link rel="alternate" hreflang="en" href="https://simonecapodicasa.music/en/concerts/">
+<link rel="alternate" hreflang="x-default" href="https://simonecapodicasa.music/concerti/">
+<script>
+(function(){var h={}[location.hash],p;try{
+  if(!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)){p=localStorage.getItem('lang');
+  if(!p){var l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(x){return String(x).toLowerCase()});
+    var x=l.filter(function(x){return x.indexOf('it')===0||x.indexOf('en')===0})[0];p=x&&x.indexOf('it')===0?'it':'en'}}
+}catch(e){}
+var u=p==='en'?(h?h[1]:'/en/concerts/'):h&&h[0];if(u)location.replace(u);})();
+</script>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://simonecapodicasa.music/concerti/">
+<meta property="og:title" content="Concerti · Simone Capodicasa">
+<meta property="og:description" content="Prossime date e mappa dei concerti con Duilleoga, The Cracking Reeds e Bards from Yesterday, in Italia e in Europa.">
+<meta property="og:image" content="https://simonecapodicasa.music/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Simone Capodicasa, flauto irlandese e uilleann pipes">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:site_name" content="Simone Capodicasa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#100d0b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/im-fell-great-primer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/gentium-book-plus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Principale">
+  <div class="wrap">
+    <a class="brand" href="/">Simone Capodicasa</a>
+    <ul class="menu" id="menu">
+      <li><a href="/ascolta/">Ascolta</a></li>
+      <li><a href="/progetti/">Progetti</a></li>
+      <li><a href="/concerti/" aria-current="page">Concerti</a></li>
+      <li><a href="/strumenti/">Strumenti</a></li>
+      <li><a href="/bio/">Bio</a></li>
+      <li><a href="/contatti/">Contatti</a></li>
+    </ul>
+    <div class="lang" aria-label="Lingua">
+      <a href="/concerti/" hreflang="it" lang="it" aria-current="true">IT</a>
+      <a href="/en/concerts/" hreflang="en" lang="en" aria-current="false">EN</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</nav>
+
+<main>
+  <section class="band" id="gigs">
+    <div class="wrap">
+      <div class="head reveal">
+        <h1>Concerti</h1>
+      </div>
+      <ol class="upcoming reveal" id="upcoming"><!--gen--><li><div class="when"><b>11</b><span>giu 2027</span></div><div class="where"><b>Provenza (Francia)</b><span><i class="dot" style="background:#7fae86"></i>Duilleoga · TBA</span></div><a class="btn ghost" href="https://duilleoga.it" target="_blank" rel="noopener noreferrer">Dettagli</a></li><!--/gen--></ol>
+      <p class="no-upcoming">Nessuna data in programma al momento.</p>
+    </div>
+  </section>
+
+  <section class="band tone-b" id="past">
+    <div class="wrap">
+      <div class="mapblock reveal">
+        <h2>Dove ho suonato</h2>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div class="chips" id="years" role="group" aria-label="Filtra per anno"></div>
+        <div class="legend" id="legend" role="group" aria-label="Filtra per progetto"></div>
+        <div class="mapgrid">
+          <div class="mapwrap" id="mapwrap">
+            <div id="map" role="region" aria-label="Mappa dei concerti"></div>
+            <button class="unlock" id="unlock" type="button"><span>Tocca per esplorare la mappa</span></button>
+            <button class="lockbtn" id="lock" type="button">Fine</button>
+          </div>
+          <div class="gigs clip" id="gig-panel">
+            <header id="gigshead"></header>
+            <ol id="giglist"></ol>
+            <button class="showall" id="showall" type="button"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year">2026</span> Simone Capodicasa<br><span class="credits">Foto: Filippo De Dionigi, Alessio Morabito · Immagine del video “Biko”: Sunshine Gospel Choir</span></footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

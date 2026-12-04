@@ -1,0 +1,32 @@
+  <section class="band" id="gigs">
+    <div class="wrap">
+      <div class="head reveal">
+        <h1>Live</h1>
+      </div>
+      <ol class="upcoming reveal" id="upcoming"><!--gen--><!--/gen--></ol>
+      <p class="no-upcoming">No upcoming dates at the moment.</p>
+    </div>
+  </section>
+
+  <section class="band tone-b" id="past">
+    <div class="wrap">
+      <div class="mapblock reveal">
+        <h2>Where I've played</h2>
+        <div class="stats" id="stats" aria-live="polite"></div>
+        <div class="chips" id="years" role="group" aria-label="Filter by year"></div>
+        <div class="legend" id="legend" role="group" aria-label="Filter by project"></div>
+        <div class="mapgrid">
+          <div class="mapwrap" id="mapwrap">
+            <div id="map" role="region" aria-label="Concert map"></div>
+            <button class="unlock" id="unlock" type="button"><span>Tap to explore the map</span></button>
+            <button class="lockbtn" id="lock" type="button">Done</button>
+          </div>
+          <div class="gigs clip" id="gig-panel">
+            <header id="gigshead"></header>
+            <ol id="giglist"></ol>
+            <button class="showall" id="showall" type="button"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
