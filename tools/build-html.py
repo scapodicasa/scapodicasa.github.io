@@ -4,10 +4,10 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UI = {
-    'it': dict(more='Scopri di più', details='Dettagli', play_video='Guarda il video', play_album='Ascolta il disco',
+    'it': dict(more='Scopri di più', details='Dettagli', read='Mostra la descrizione', play_video='Guarda il video', play_album='Ascolta il disco',
                months='gen feb mar apr mag giu lug ago set ott nov dic'.split(),
                countries={'IT': 'Italia', 'FR': 'Francia', 'CH': 'Svizzera', 'DE': 'Germania', 'SI': 'Slovenia', 'IE': 'Irlanda', 'ES': 'Spagna'}),
-    'en': dict(more='Learn more', details='Details', play_video='Play video', play_album='Play album',
+    'en': dict(more='Learn more', details='Details', read='Show description', play_video='Play video', play_album='Play album',
                months='Jan Feb Mar Apr May Jun Jul Aug Sept Oct Nov Dec'.split(),
                countries={'IT': 'Italy', 'FR': 'France', 'CH': 'Switzerland', 'DE': 'Germany', 'SI': 'Slovenia', 'IE': 'Ireland', 'ES': 'Spain'}),
 }
@@ -53,7 +53,7 @@ def render(lang, C, gigs, base):
 
     out['gear-list'] = ''.join(
         f'<section><h3>{e(t(g["group"]))}</h3><ul>' + ''.join(
-            f'<li><div><b>{e(t(i["name"]))}</b>' + (f'<a href="{e(i["url"])}"{EXT}>{e(i["maker"])}</a>' if i.get('url') else f'<span>{e(i["maker"])}</span>') + (f'<small>{e(t(i["specs"]))}</small>' if i.get('specs') else '') + '</div>'
+            f'<li><div><b>{e(t(i["name"]))}</b>' + (f'<a href="{e(i["url"])}"{EXT}>{e(i["maker"])}</a>' if i.get('url') else f'<span>{e(i["maker"])}</span>') + (f'<small>{e(t(i["specs"]))}</small>' if i.get('specs') else '') + (f'<button class="toggle" type="button" aria-expanded="false" aria-label="{ui["read"]}"></button>' if i.get('note') else '') + '</div>'
             + (f'<p>{e(t(i["note"]))}</p>' if i.get('note') else '') + '</li>'
             for i in g['items']) + '</ul></section>'
         for g in C['gear'])
@@ -93,9 +93,9 @@ PAGES = [
          en=dict(path='/en/concerts/', label='Live', title='Concerts' + SUFFIX,
                  description='Upcoming dates and a map of concerts with Duilleoga, The Cracking Reeds and Bards from Yesterday, across Italy and Europe.')),
     dict(id='gear', it=dict(path='/strumenti/', label='Strumenti',
-                            description='I flauti irlandesi, i whistle e le uilleann pipes che suono, con i nomi dei costruttori.'),
+                            description='I flauti irlandesi, i whistle e le uilleann pipes che suono: chi li ha costruiti e la storia di alcuni di loro.'),
          en=dict(path='/en/gear/', label='Gear',
-                 description='The Irish flutes, whistles and uilleann pipes I play, and the makers who built them.')),
+                 description='The Irish flutes, whistles and uilleann pipes I play: who made them, and the stories behind some of them.')),
     dict(id='bio', it=dict(path='/bio/', label='Bio',
                            description='Dal flauto traverso classico al flauto irlandese e alle uilleann pipes: la storia di Simone Capodicasa, musicista di Torino.'),
          en=dict(path='/en/about/', label='About',

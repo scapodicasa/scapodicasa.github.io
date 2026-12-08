@@ -5,9 +5,9 @@ const lang = document.documentElement.lang === 'en' ? 'en' : 'it';
 const BASE = '/';
 const t = v => (v && typeof v === 'object') ? (v[lang] ?? v.it) : v;
 const UI = {
-  it: { n: { concerts: ['concerto', 'concerti'], cities: ['città', 'città'], countries: ['paese', 'paesi'] }, all: 'Tutti', showall: n => `Mostra tutti (${n})`, inyear: y => y === 'all' ? 'Tutti gli anni' : `Nel ${y}`, details: 'Dettagli', more: 'Scopri di più', playVideo: 'Guarda il video', playAlbum: 'Ascolta il disco', none: 'Nessun concerto con questi filtri.', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu',
+  it: { n: { concerts: ['concerto', 'concerti'], cities: ['città', 'città'], countries: ['paese', 'paesi'] }, all: 'Tutti', showall: n => `Mostra tutti (${n})`, inyear: y => y === 'all' ? 'Tutti gli anni' : `Nel ${y}`, details: 'Dettagli', read: 'Mostra la descrizione', more: 'Scopri di più', playVideo: 'Guarda il video', playAlbum: 'Ascolta il disco', none: 'Nessun concerto con questi filtri.', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu',
         C: { IT: 'Italia', IE: 'Irlanda', FR: 'Francia', DE: 'Germania', CH: 'Svizzera', ES: 'Spagna', SI: 'Slovenia' } },
-  en: { n: { concerts: ['concert', 'concerts'], cities: ['city', 'cities'], countries: ['country', 'countries'] }, all: 'All', showall: n => `Show all (${n})`, inyear: y => y === 'all' ? 'All years' : `In ${y}`, details: 'Details', more: 'Learn more', playVideo: 'Play video', playAlbum: 'Play album', none: 'No concerts match these filters.', menuOpen: 'Open menu', menuClose: 'Close menu',
+  en: { n: { concerts: ['concert', 'concerts'], cities: ['city', 'cities'], countries: ['country', 'countries'] }, all: 'All', showall: n => `Show all (${n})`, inyear: y => y === 'all' ? 'All years' : `In ${y}`, details: 'Details', read: 'Show description', more: 'Learn more', playVideo: 'Play video', playAlbum: 'Play album', none: 'No concerts match these filters.', menuOpen: 'Open menu', menuClose: 'Close menu',
         C: { IT: 'Italy', IE: 'Ireland', FR: 'France', DE: 'Germany', CH: 'Switzerland', ES: 'Spain', SI: 'Slovenia' } }
 };
 const u = () => UI[lang];
@@ -121,9 +121,18 @@ function renderUpcoming() {
 function renderGear() {
   $('#gear-list').innerHTML = C.gear.map(g => `
     <section><h3>${esc(t(g.group))}</h3><ul>
-      ${g.items.map(i => `<li><div><b>${esc(t(i.name))}</b>${i.url ? `<a href="${esc(i.url)}">${esc(i.maker)}</a>` : `<span>${esc(i.maker)}</span>`}${i.specs ? `<small>${esc(t(i.specs))}</small>` : ''}</div>${i.note ? `<p>${esc(t(i.note))}</p>` : ''}</li>`).join('')}
+      ${g.items.map(i => `<li><div><b>${esc(t(i.name))}</b>${i.url ? `<a href="${esc(i.url)}">${esc(i.maker)}</a>` : `<span>${esc(i.maker)}</span>`}${i.specs ? `<small>${esc(t(i.specs))}</small>` : ''}${i.note ? `<button class="toggle" type="button" aria-expanded="false" aria-label="${esc(u().read)}"></button>` : ''}</div>${i.note ? `<p>${esc(t(i.note))}</p>` : ''}</li>`).join('')}
     </ul></section>`).join('');
+  $('#gear-list').classList.add('js');
 }
+if ($('#gear-list')) $('#gear-list').addEventListener('click', e => {
+  const li = e.target.closest('li');
+  const b = li && li.querySelector('.toggle');
+  if (!b || !b.offsetParent || e.target.closest('a')) return;
+  const open = b.getAttribute('aria-expanded') !== 'true';
+  b.setAttribute('aria-expanded', open);
+  b.closest('li').classList.toggle('open', open);
+});
 
 const touch = matchMedia('(pointer: coarse)').matches;
 const mapwrap = $('#mapwrap');
