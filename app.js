@@ -121,7 +121,7 @@ function renderUpcoming() {
 function renderGear() {
   $('#gear-list').innerHTML = C.gear.map(g => `
     <section><h3>${esc(t(g.group))}</h3><ul>
-      ${g.items.map(i => `<li><b>${esc(t(i.name))}</b>${i.url ? `<a href="${esc(i.url)}">${esc(i.maker)}</a>` : `<span>${esc(i.maker)}</span>`}</li>`).join('')}
+      ${g.items.map(i => `<li><div><b>${esc(t(i.name))}</b>${i.url ? `<a href="${esc(i.url)}">${esc(i.maker)}</a>` : `<span>${esc(i.maker)}</span>`}${i.specs ? `<small>${esc(t(i.specs))}</small>` : ''}</div>${i.note ? `<p>${esc(t(i.note))}</p>` : ''}</li>`).join('')}
     </ul></section>`).join('');
 }
 

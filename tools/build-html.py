@@ -53,7 +53,8 @@ def render(lang, C, gigs, base):
 
     out['gear-list'] = ''.join(
         f'<section><h3>{e(t(g["group"]))}</h3><ul>' + ''.join(
-            f'<li><b>{e(t(i["name"]))}</b>' + (f'<a href="{e(i["url"])}"{EXT}>{e(i["maker"])}</a>' if i.get('url') else f'<span>{e(i["maker"])}</span>') + '</li>'
+            f'<li><div><b>{e(t(i["name"]))}</b>' + (f'<a href="{e(i["url"])}"{EXT}>{e(i["maker"])}</a>' if i.get('url') else f'<span>{e(i["maker"])}</span>') + (f'<small>{e(t(i["specs"]))}</small>' if i.get('specs') else '') + '</div>'
+            + (f'<p>{e(t(i["note"]))}</p>' if i.get('note') else '') + '</li>'
             for i in g['items']) + '</ul></section>'
         for g in C['gear'])
 

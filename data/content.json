@@ -106,22 +106,54 @@
    "items": [
     {
      "name": "D",
-     "maker": "Pol Jezequel"
+     "maker": "Pol Jezequel",
+     "specs": {
+      "it": "Blackwood · 6 chiavi",
+      "en": "Blackwood · 6 keys"
+     },
+     "note": {
+      "it": "Semplicemente il miglior flauto che abbia mai avuto tra le mani: risposta pronta, facilissimo da suonare, sembra fatto su misura per me. Un look inconfondibile. È il mio numero uno.",
+      "en": "Simply the best flute I've ever owned: quick to respond, effortless to play, and it suits me perfectly. Unmistakable to look at, too. My number one."
+     }
     },
     {
-     "name": "F, E♭, D, C",
+     "name": "F, E♭, D",
      "maker": "Geert Lejeune",
-     "url": "http://www.geertlejeune.com/"
+     "url": "http://www.geertlejeune.com/",
+     "specs": {
+      "it": "Blackwood\nF · senza chiavi\nE♭ · 7 chiavi (doppio B♭)\nD · 6 chiavi",
+      "en": "Blackwood\nF · keyless\nE♭ · 7 keys (double B♭)\nD · 6 keys"
+     },
+     "note": {
+      "it": "I flauti di Geert sono una scelta ovvia per chiunque cerchi strumenti di qualità. Il mio Re è, di fatto, lo strumento con cui ho imparato a suonare la musica irlandese.",
+      "en": "Geert's flutes are an obvious choice for anyone who wants a quality instrument. My D is the flute I really learned Irish music on."
+     }
     },
     {
      "name": "B♭",
      "maker": "Michael & Pip Grinter",
-     "url": "https://www.grinterflutes.com/"
+     "url": "https://www.grinterflutes.com/",
+     "specs": {
+      "it": "Blackwood · 6 chiavi",
+      "en": "Blackwood · 6 keys"
+     },
+     "note": {
+      "it": "L'ho comprato usato: era un flauto senza chiavi costruito da Michael Grinter. L'ho poi mandato a suo figlio Pip perché ci montasse le chiavi e lo completasse. Uno strumento raro, anzi unico.",
+      "en": "I bought it second-hand as a keyless flute made by Michael Grinter, then sent it to his son Pip, who fitted the keys and completed it. A rare instrument, or rather one of a kind."
+     }
     },
     {
      "name": "D",
      "maker": "Matteo Ronchi",
-     "url": "https://www.instagram.com/italianuilleannpiper/"
+     "url": "https://www.instagram.com/italianuilleannpiper/",
+     "specs": {
+      "it": "Stampato in 3D · senza chiavi",
+      "en": "3D-printed · keyless"
+     },
+     "note": {
+      "it": "Matteo è un costruttore emergente che si sta facendo notare. Sta sviluppando i suoi flauti stampati in 3D, un progetto che sostengo volentieri: chi comincia deve poter trovare strumenti economici, ma con tutto al posto giusto. Il suono è di facile emissione e ha il carattere giusto per la musica irlandese. Lo uso dal vivo quando il clima è troppo rischioso per il legno, e in viaggio: sta nello zaino e suono quando capita l'occasione. Un vero coltellino svizzero!",
+      "en": "Matteo is an up-and-coming maker who's starting to make a name for himself. He's developing his own 3D-printed flutes, a project I'm glad to support: anyone starting out should be able to find an affordable instrument that still has everything in the right place. It speaks easily and has the right character for Irish music. I play it on stage when the weather is too risky for wood, and take it travelling: it lives in my rucksack, ready whenever the chance comes up. A real Swiss Army knife!"
+     }
     }
    ]
   },
@@ -134,7 +166,11 @@
     {
      "name": "E♭, D, C, F, Low D",
      "maker": "Colin Goldie",
-     "url": "https://www.colingoldie.de/"
+     "url": "https://www.colingoldie.de/",
+     "note": {
+      "it": "I whistle di Colin Goldie non hanno bisogno di presentazioni: semplicemente i migliori al mondo, con un suono riconoscibile che si adatta perfettamente al mio stile.",
+      "en": "Colin Goldie's whistles need no introduction: simply the best in the world, with an instantly recognisable sound that fits my style perfectly."
+     }
     }
    ]
   },
@@ -149,7 +185,15 @@
       "it": "Chanter in concert pitch",
       "en": "Concert pitch chanter"
      },
-     "maker": "Andrea Morandini"
+     "maker": "Andrea Morandini",
+     "specs": {
+      "it": "Ebano e ottone · 5 chiavi + stopkey",
+      "en": "Ebony and brass · 5 keys + stopkey"
+     },
+     "note": {
+      "it": "Uno strumento con una qualità costruttiva tra le più alte che si potessero avere. Andrea è stato uno dei pochi pipemaker italiani, purtroppo non più con noi, e curava in modo maniacale i dettagli costruttivi e la precisione timbrica dei suoi strumenti.",
+      "en": "Built to as high a standard as you could hope to find. Andrea, sadly no longer with us, was one of the few Italian pipemakers, with a painstaking attention to every detail of construction and to the tonal precision of each instrument."
+     }
     },
     {
      "name": {
