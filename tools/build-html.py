@@ -37,7 +37,8 @@ def render(lang, C, gigs, base):
     for m in C['listen']:
         p = proj.get(m['project'], other)
         who = m.get('name') or pname(p)
-        img = f'<img src="{e(base + m["poster"])}" alt="" loading="lazy">' if m.get('poster') else '<span class="poster-type" aria-hidden="true"></span>'
+        focus = f' style="object-position:{e(m["focus"])}"' if m.get('focus') else ''
+        img = f'<img src="{e(base + m["poster"])}" alt="" loading="lazy"{focus}>' if m.get('poster') else '<span class="poster-type" aria-hidden="true"></span>'
         label = (ui['play_album'] if m['type'] == 'spotify' else ui['play_video']) + ': ' + who + ' · ' + t(m['meta'])
         items.append(f'<article class="project"><figure><a class="video" href="{e(m["more"])}"{EXT} aria-label="{e(label)}">{img}{PLAY}</a></figure>'
                      f'<div class="body"><h3>{e(who)}</h3><p>{e(t(m["meta"]))}</p>'
@@ -81,9 +82,9 @@ PAGES = [
          en=dict(path='/en/', title='Simone Capodicasa · Irish music from Turin, Italy',
                  description='Irish flute and uilleann pipes with Duilleoga, The Cracking Reeds and Bards from Yesterday. From Turin to festivals across Italy and Europe.')),
     dict(id='listen', it=dict(path='/ascolta/', label='Ascolta',
-                              description='Video e dischi con Duilleoga, The Cracking Reeds e il Sunshine Gospel Choir: flauto irlandese e uilleann pipes.'),
+                              description='Video con Duilleoga, The Cracking Reeds e il Sunshine Gospel Choir: flauto irlandese e uilleann pipes.'),
          en=dict(path='/en/listen/', label='Listen',
-                 description='Videos and records with Duilleoga, The Cracking Reeds and the Sunshine Gospel Choir: Irish flute and uilleann pipes.')),
+                 description='Videos with Duilleoga, The Cracking Reeds and the Sunshine Gospel Choir: Irish flute and uilleann pipes.')),
     dict(id='projects', it=dict(path='/progetti/', label='Progetti',
                                 description='Duilleoga, The Cracking Reeds e Bards from Yesterday: i gruppi di musica irlandese e folk in cui suono flauto e uilleann pipes.'),
          en=dict(path='/en/projects/', label='Projects',
@@ -104,7 +105,12 @@ PAGES = [
                                description='Flauto irlandese, whistle e uilleann pipes per registrazioni in studio, concerti, eventi e collaborazioni. Scrivimi.'),
          en=dict(path='/en/contact/', label='Contact',
                  description='Irish flute, whistles and uilleann pipes for studio recordings, concerts, events and collaborations. Get in touch.')),
+    dict(id='privacy', menu=False, it=dict(path='/privacy/', label='Privacy',
+                                           description='Quali dati tratta il sito di Simone Capodicasa: hosting, video di YouTube ed email.'),
+         en=dict(path='/en/privacy/', label='Privacy',
+                 description='What data Simone Capodicasa’s website handles: hosting, YouTube videos and email.')),
 ]
+MENU = [p for p in PAGES if p['id'] != 'home' and p.get('menu', True)]
 STRINGS = {
     'it': dict(nav_label='Principale', lang_label='Lingua', menu_open='Apri il menu', og_locale='it_IT', og_locale_alt='en_GB',
                og_image_alt='Simone Capodicasa, flauto irlandese e uilleann pipes', job='Musicista: flauto irlandese e uilleann pipes',
@@ -135,7 +141,7 @@ def fill(path, body, parts):
 def redirect(page, lang):
     hashes = {}
     if page['id'] == 'home':
-        hashes = {'#' + p['id']: [p['it']['path'], p['en']['path']] for p in PAGES if p['id'] != 'home'}
+        hashes = {'#' + p['id']: [p['it']['path'], p['en']['path']] for p in MENU}
     h = json.dumps(hashes, separators=(',', ':'))
     if lang == 'en':
         if not hashes:
@@ -158,13 +164,14 @@ def page_html(layout, page, lang, parts):
     body = fill(meta['path'], body, parts)
     menu = '\n'.join(
         f'      <li><a href="{p[lang]["path"]}"' + (' aria-current="page"' if p is page else '') + f'>{e(p[lang]["label"])}</a></li>'
-        for p in PAGES if p['id'] != 'home')
+        for p in MENU)
     values = dict(
         lang=lang, title=e(meta.get('title') or meta['label'] + SUFFIX), description=e(meta['description']),
         url=SITE + meta['path'], url_it=SITE + page['it']['path'], url_en=SITE + page['en']['path'],
         redirect=redirect(page, lang), jsonld=JSONLD % S['job'] if page['id'] == 'home' else '',
         og_image_alt=e(S['og_image_alt']), og_locale=S['og_locale'], og_locale_alt=S['og_locale_alt'],
         nav_label=S['nav_label'], lang_label=S['lang_label'], menu_open=S['menu_open'], home=PAGES[0][lang]['path'],
+        privacy=next(p for p in PAGES if p['id'] == 'privacy')[lang]['path'],
         menu=menu, path_it=page['it']['path'], path_en=page['en']['path'],
         current_it=str(lang == 'it').lower(), current_en=str(lang == 'en').lower(),
         main=body, year=date.today().year, credits=e(S['credits']))

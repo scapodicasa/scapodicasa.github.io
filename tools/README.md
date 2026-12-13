@@ -11,8 +11,8 @@ le genera `tools/build-html.py` a partire da `tools/site/` e `data/`, e il risul
 
 ```
 index.html          home italiana (/), solo nome e foto
-ascolta/, progetti/, concerti/, strumenti/, bio/, contatti/        pagine italiane (index.html dentro ognuna)
-en/, en/listen/, en/projects/, en/concerts/, en/gear/, en/about/, en/contact/   pagine inglesi
+ascolta/, progetti/, concerti/, strumenti/, bio/, contatti/, privacy/        pagine italiane (index.html dentro ognuna)
+en/, en/listen/, en/projects/, en/concerts/, en/gear/, en/about/, en/contact/, en/privacy/   pagine inglesi
 sitemap.xml         elenco delle pagine per i motori di ricerca (generato)
 404.html            pagina di errore
 style.css           stile
@@ -34,6 +34,8 @@ CNAME               dominio simonecapodicasa.music
 `python3 tools/build-html.py`. `layout.html` contiene la parte comune a tutte le pagine (intestazione, menu, piè di pagina);
 `<pagina>.it.html` e `<pagina>.en.html` contengono il contenuto di ogni pagina. Titoli, descrizioni per Google, indirizzi
 e voci di menu stanno nella lista `PAGES` all'inizio di `tools/build-html.py`.
+La pagina privacy ha `menu=False`: non compare nel menu, ma è collegata dal piè di pagina e dalla nota vicino ai video.
+Se aggiungi o togli un servizio esterno (video, mappe, statistiche), aggiorna anche `privacy.it.html` e `privacy.en.html`.
 Per aggiungere una pagina: una voce in `PAGES` e i due file `tools/site/<id>.it.html` e `<id>.en.html`.
 Le pagine HTML generate non si modificano a mano: verrebbero sovrascritte.
 

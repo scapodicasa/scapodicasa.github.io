@@ -55,6 +55,7 @@
    "project": "duilleoga",
    "id": "6nkf5T3nwTc",
    "poster": "img/duilleoga.webp",
+   "focus": "50% 18%",
    "meta": {
     "it": "Parcel of Land · videoclip",
     "en": "Parcel of Land · music video"
@@ -66,18 +67,18 @@
    }
   },
   {
-   "type": "spotify",
+   "type": "youtube",
    "project": "tcr",
-   "id": "79UP2AlcSLvYb2q3vNaztq",
-   "poster": "img/tcr-ep.webp",
+   "id": "hh5RQHHq6cs",
+   "poster": "img/tcr-false-lady.webp",
    "meta": {
-    "it": "EP omonimo · 2026 · 5 brani",
-    "en": "Self-titled EP · 2026 · 5 tracks"
+    "it": "False Lady · videoclip",
+    "en": "False Lady · music video"
    },
-   "more": "https://open.spotify.com/album/79UP2AlcSLvYb2q3vNaztq",
+   "more": "https://www.youtube.com/watch?v=hh5RQHHq6cs",
    "moreLabel": {
-    "it": "Apri in Spotify",
-    "en": "Open in Spotify"
+    "it": "Guarda su YouTube",
+    "en": "Watch on YouTube"
    }
   },
   {

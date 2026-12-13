@@ -74,7 +74,7 @@ function renderListen() {
     const label = `${who} · ${t(m.meta)}`;
     return `<article class="project">
       <figure><button class="video" type="button" data-i="${i}" aria-label="${esc((m.type === 'spotify' ? u().playAlbum : u().playVideo) + ': ' + label)}">
-        ${m.poster ? `<img src="${esc(BASE + m.poster)}" alt="" loading="lazy">` : '<span class="poster-type" aria-hidden="true"></span>'}${PLAY}
+        ${m.poster ? `<img src="${esc(BASE + m.poster)}" alt="" loading="lazy"${m.focus ? ` style="object-position:${esc(m.focus)}"` : ''}>` : '<span class="poster-type" aria-hidden="true"></span>'}${PLAY}
       </button></figure>
       <div class="body">
         <h3>${esc(who)}</h3>
