@@ -14,7 +14,7 @@ index.html          home italiana (/), solo nome e foto
 ascolta/, progetti/, concerti/, strumenti/, bio/, contatti/, privacy/        pagine italiane (index.html dentro ognuna)
 en/, en/listen/, en/projects/, en/concerts/, en/gear/, en/about/, en/contact/, en/privacy/   pagine inglesi
 sitemap.xml         elenco delle pagine per i motori di ricerca (generato)
-404.html            pagina di errore
+404.html            pagina di errore (generata da tools/site/404.html)
 style.css           stile
 app.js              menu, video, progetti, date, mappa dei concerti
 fonts.css, fonts/   caratteri ospitati sul sito (IM Fell Great Primer, Gentium Book Plus, IM Fell English SC)

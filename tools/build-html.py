@@ -178,6 +178,13 @@ def page_html(layout, page, lang, parts):
     return re.sub(r'\{\{(\w+)\}\}', lambda m: str(values[m.group(1)]), layout)
 
 
+def not_found_html(layout):
+    home = page_html(layout, PAGES[0], 'it', {})
+    parts = {tag: re.search(rf'<{tag}\b.*?</{tag}>', home, re.S).group(0) for tag in ('nav', 'footer')}
+    source = open(os.path.join(ROOT, 'tools', 'site', '404.html'), encoding='utf-8').read()
+    return re.sub(r'\{\{(\w+)\}\}', lambda m: parts[m.group(1)], source)
+
+
 def main():
     C = json.load(open(os.path.join(ROOT, 'data', 'content.json'), encoding='utf-8'))
     gigs = json.load(open(os.path.join(ROOT, 'data', 'gigs.json'), encoding='utf-8'))['gigs']
@@ -198,6 +205,7 @@ def main():
                 open(out, 'w', encoding='utf-8').write(s)
                 changed.append(path)
             lastmod[path] = old.get(SITE + path, today) if s == prev else today
+    open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(not_found_html(layout))
     urls = []
     for page in PAGES:
         alts = ''.join(f'    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE + page[l]["path"]}"/>\n'

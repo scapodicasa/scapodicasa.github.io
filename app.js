@@ -254,7 +254,7 @@ function loadMap() {
   if (mapLoading) return mapLoading;
   const css = document.createElement('link');
   css.rel = 'stylesheet'; css.href = BASE + 'vendor/leaflet.css';
-  document.head.append(css);
+  document.head.prepend(css);
   const js = new Promise((ok, ko) => { const sc = document.createElement('script'); sc.src = BASE + 'vendor/leaflet.js'; sc.onload = ok; sc.onerror = ko; document.body.append(sc); });
   mapLoading = Promise.all([js, fetch(BASE + 'data/europe.json').then(r => r.json())]).then(([, geo]) => {
     initMap(geo);

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-20",
  "gigs": [
   {
    "date": "2019-02-06",
@@ -258,6 +258,46 @@
    "venue": "Grand e Gross Brewery Company",
    "lat": 44.8465,
    "lng": 7.7181
+  },
+  {
+   "date": "2023-04-22",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2023-04-23",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
+  },
+  {
+   "date": "2023-04-24",
+   "project": "bfy",
+   "city": "Marcallo con Casone",
+   "country": "IT",
+   "prov": "MI",
+   "venue": "Insubria Festival",
+   "lat": 45.4844,
+   "lng": 8.8673
+  },
+  {
+   "date": "2023-04-25",
+   "project": "bfy",
+   "city": "Roma",
+   "country": "IT",
+   "cityEn": "Rome",
+   "venue": "Festival Irlandese",
+   "lat": 41.893,
+   "lng": 12.4835
   },
   {
    "date": "2023-06-24",
@@ -702,8 +742,8 @@
    "city": "Saint-Cyprien",
    "country": "FR",
    "venue": "Le Festival des Nuits Celtiques",
-   "lat": 42.6186,
-   "lng": 3.0064
+   "lat": 45.5414,
+   "lng": 4.2327
   },
   {
    "date": "2025-03-08",
@@ -711,8 +751,8 @@
    "city": "Saint-Cyprien",
    "country": "FR",
    "venue": "Le Festival des Nuits Celtiques",
-   "lat": 42.6186,
-   "lng": 3.0064
+   "lat": 45.5414,
+   "lng": 4.2327
   },
   {
    "date": "2025-03-14",

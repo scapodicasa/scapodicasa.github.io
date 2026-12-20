@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagina non trovata · Simone Capodicasa</title>
+<meta name="description" content="Pagina non trovata sul sito di Simone Capodicasa, flauto irlandese e uilleann pipes.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#100d0b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/style.css">
 <style>
-  .lost{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px max(5vw,18px)}
+  .lost{display:grid;place-items:center;text-align:center;padding:104px max(5vw,18px) 40px}
   .lost h1{font-size:clamp(44px,8vw,96px);font-weight:400;margin-bottom:18px}
   .lost h1 em{color:var(--brass)}
   .lost p{color:var(--muted);max-width:40ch;margin:0 auto 28px}
@@ -18,6 +19,26 @@
 </style>
 </head>
 <body>
+
+<nav class="nav" id="nav" aria-label="Principale">
+  <div class="wrap">
+    <a class="brand" href="/">Simone Capodicasa</a>
+    <ul class="menu" id="menu">
+      <li><a href="/ascolta/">Ascolta</a></li>
+      <li><a href="/progetti/">Progetti</a></li>
+      <li><a href="/concerti/">Concerti</a></li>
+      <li><a href="/strumenti/">Strumenti</a></li>
+      <li><a href="/bio/">Bio</a></li>
+      <li><a href="/contatti/">Contatti</a></li>
+    </ul>
+    <div class="lang" aria-label="Lingua">
+      <a href="/" hreflang="it" lang="it" aria-current="true">IT</a>
+      <a href="/en/" hreflang="en" lang="en" aria-current="false">EN</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</nav>
+
 <main class="lost">
   <div>
     <h1>Fuori <em>tempo</em></h1>
@@ -28,5 +49,9 @@
     </div>
   </div>
 </main>
+
+<footer>© <span id="year">2026</span> Simone Capodicasa<br><span class="credits">Foto: Filippo De Dionigi, Alessio Morabito · Immagine del video “Biko”: Sunshine Gospel Choir</span><br><a class="privacy" href="/privacy/">Privacy</a></footer>
+
+<script src="/app.js"></script>
 </body>
 </html>
