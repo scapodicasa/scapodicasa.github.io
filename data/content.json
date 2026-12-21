@@ -11,7 +11,12 @@
     "it": "Simone, Beatrice e Simone, nonostante la giovane età, sono già musicisti affermati in progetti diversi, che spaziano dalla musica classica al folk con incursioni nei generi contemporanei. Con Duilleoga hanno deciso di unire esperienze e sensibilità artistiche per dare vita a un progetto unico: un trio che fonde tradizione e modernità in una proposta fresca e coinvolgente."
    },
    "url": "https://duilleoga.it",
-   "color": "#7fae86"
+   "color": "#7fae86",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UC8R0WECWi87D0P_kh8RglSQ",
+    "instagram": "https://www.instagram.com/duilleoga.it/",
+    "spotify": "https://open.spotify.com/artist/3s3zx3hcoTanbw0xcnmxXx"
+   }
   },
   {
    "id": "tcr",
@@ -24,7 +29,12 @@
     "it": "The Cracking Reeds fondono la musica tradizionale irlandese con influenze rock e pop. Il loro repertorio vi porterà in viaggio lungo l’Isola di Smeraldo, facendovi ballare su ritmi scatenati e cantare a squarciagola canzoni senza tempo."
    },
    "url": "https://www.thecrackingreeds.band",
-   "color": "#d0714f"
+   "color": "#d0714f",
+   "links": {
+    "youtube": "https://www.youtube.com/@TheCrackingReeds",
+    "instagram": "https://www.instagram.com/thecrackingreeds.band/",
+    "spotify": "https://open.spotify.com/artist/3QD464NKG4MokKqhm5uQt4"
+   }
   },
   {
    "id": "bfy",
@@ -38,7 +48,12 @@
    },
    "url": "https://bardsfromyesterday.weebly.com/",
    "color": "#8aa6d1",
-   "focus": "50% 18%"
+   "focus": "50% 18%",
+   "links": {
+    "youtube": "https://www.youtube.com/channel/UCdi3HGo4HZit8juM5hjSIeg",
+    "instagram": "https://www.instagram.com/bards_from_yesterday/",
+    "spotify": "https://open.spotify.com/artist/3bhE98h7u5iwaBRUCdb19E"
+   }
   }
  ],
  "projectOther": {

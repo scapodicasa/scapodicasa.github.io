@@ -4,15 +4,21 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UI = {
-    'it': dict(more='Scopri di più', details='Dettagli', read='Mostra la descrizione', play_video='Guarda il video', play_album='Ascolta il disco',
+    'it': dict(site='Sito', details='Dettagli', read='Mostra la descrizione', play_video='Guarda il video', play_album='Ascolta il disco',
                months='gen feb mar apr mag giu lug ago set ott nov dic'.split(),
                countries={'IT': 'Italia', 'FR': 'Francia', 'CH': 'Svizzera', 'DE': 'Germania', 'SI': 'Slovenia', 'IE': 'Irlanda', 'ES': 'Spagna'}),
-    'en': dict(more='Learn more', details='Details', read='Show description', play_video='Play video', play_album='Play album',
+    'en': dict(site='Website', details='Details', read='Show description', play_video='Play video', play_album='Play album',
                months='Jan Feb Mar Apr May Jun Jul Aug Sept Oct Nov Dec'.split(),
                countries={'IT': 'Italy', 'FR': 'France', 'CH': 'Switzerland', 'DE': 'Germany', 'SI': 'Slovenia', 'IE': 'Ireland', 'ES': 'Spain'}),
 }
 PLAY = '<span class="play"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></span>'
 EXT = ' target="_blank" rel="noopener noreferrer"'
+ICONS = {
+    'site': (None, '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.8 5.5 3.8 9s-1.2 6.5-3.8 9c-2.6-2.5-3.8-5.5-3.8-9S9.4 5.5 12 3z"/>'),
+    'youtube': ('YouTube', '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l4.8-2.8z"/>'),
+    'instagram': ('Instagram', '<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r=".9"/>'),
+    'spotify': ('Spotify', '<circle cx="12" cy="12" r="9"/><path d="M7.5 9.6c3-.9 6.4-.6 9 .9M8 12.6c2.5-.7 5.2-.4 7.3.8M8.6 15.3c1.9-.5 3.9-.3 5.5.6"/>'),
+}
 e = lambda s: html.escape(str(s or ''), quote=True)
 
 
@@ -49,7 +55,10 @@ def render(lang, C, gigs, base):
         f'<article class="project"><figure><img src="{e(base + p["img"])}" alt="{e(p["name"])}" width="{int(p["w"])}" height="{int(p["h"])}" loading="lazy"'
         + (f' style="object-position:{e(p["focus"])}"' if p.get('focus') else '') + '></figure>'
         f'<div class="body"><h3>{e(p["name"])}</h3><p>{e(t(p["text"]))}</p>'
-        f'<a class="more" href="{e(p["url"])}"{EXT}>{e(ui["more"])} <span aria-hidden="true">→</span></a></div></article>'
+        f'<div class="icons">'
+        + ''.join(f'<a href="{e(url)}"{EXT} aria-label="{e(p["name"])} · {e(ICONS[k][0] or ui["site"])}"><svg viewBox="0 0 24 24" aria-hidden="true">{ICONS[k][1]}</svg></a>'
+                  for k, url in {'site': p['url'], **p.get('links', {})}.items())
+        + '</div></div></article>'
         for p in C['projects'])
 
     out['gear-list'] = ''.join(
